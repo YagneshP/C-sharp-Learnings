@@ -1,0 +1,15 @@
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/bin/Debug/net7.0/FirstProgram
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/bin/Debug/net7.0/FirstProgram.deps.json
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/bin/Debug/net7.0/FirstProgram.runtimeconfig.json
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/bin/Debug/net7.0/FirstProgram.dll
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/bin/Debug/net7.0/FirstProgram.pdb
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/FirstProgram.csproj.AssemblyReference.cache
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/FirstProgram.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/FirstProgram.AssemblyInfoInputs.cache
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/FirstProgram.AssemblyInfo.cs
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/FirstProgram.csproj.CoreCompileInputs.cache
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/FirstProgram.dll
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/refint/FirstProgram.dll
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/FirstProgram.pdb
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/FirstProgram.genruntimeconfig.cache
+/Users/yagneshparekh/Yagnesh_WebDev/C-sharp-Learnings/Day1/FirstProgram/obj/Debug/net7.0/ref/FirstProgram.dll
